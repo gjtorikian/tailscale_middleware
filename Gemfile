@@ -14,10 +14,10 @@ end
 
 group :test do
   gem "minitest", "~> 6.0"
-  gem "mocha", "~> 3.0"
+  gem "mocha", "~> 4.0"
   gem "minitest-focus", "~> 1.1"
 
-  gem "webmock", "~> 3.24"
+  gem "webmock", "~> 6.0"
   gem "rack-test", "~> 2.2"
 end
 
